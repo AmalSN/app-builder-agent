@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+client/dist/
+server/dist/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# SQLite databases
+server/prisma/dev.db
+*.db
+*.db-journal

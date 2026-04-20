@@ -1,0 +1,17 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "concurrently -k -n client,server -c cyan,magenta \"pnpm -C client dev\" \"pnpm -C server dev\"",
+    "dev:client": "pnpm -C client dev",
+    "dev:server": "pnpm -C server dev",
+    "build": "pnpm -C client build && pnpm -C server build",
+    "test": "pnpm -C server test",
+    "lint": "pnpm -C client lint && pnpm -C server lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
